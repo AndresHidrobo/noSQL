@@ -1,0 +1,450 @@
+[
+  {
+    "_id": { "$oid": "64e1000000000000000001" },
+    "customer_id": { "$oid": "64a1000000000000000001" },
+    "status": "DELIVERED",
+    "created_at": { "$date": "2024-06-01T10:00:00Z" },
+    "updated_at": { "$date": "2024-06-05T14:00:00Z" },
+    "items": [
+      {
+        "product_id": { "$oid": "64d1000000000000000001" },
+        "product_name": "Pack Plantillas Figma Pro",
+        "quantity": 1,
+        "unit_price": 79000
+      },
+      {
+        "product_id": { "$oid": "64d1000000000000000002" },
+        "product_name": "Plantilla CV Ejecutivo",
+        "quantity": 2,
+        "unit_price": 25000
+      }
+    ],
+    "total_amount": 129000,
+    "payments": [
+      {
+        "payment_id": "PAY-001-A",
+        "method": "credit_card",
+        "amount": 129000,
+        "status": "FAILED",
+        "attempted_at": { "$date": "2024-06-01T10:05:00Z" },
+        "gateway_ref": null,
+        "error": "insufficient_funds"
+      },
+      {
+        "payment_id": "PAY-001-B",
+        "method": "credit_card",
+        "amount": 129000,
+        "status": "APPROVED",
+        "attempted_at": { "$date": "2024-06-01T10:15:00Z" },
+        "gateway_ref": "GW-2024-001",
+        "error": null
+      }
+    ],
+    "fulfillment": {
+      "status": "DONE",
+      "assigned_to": "ops-team",
+      "updated_at": { "$date": "2024-06-05T14:00:00Z" }
+    },
+    "status_history": [
+      {
+        "from_status": null,
+        "to_status": "CREATED",
+        "changed_at": { "$date": "2024-06-01T10:00:00Z" },
+        "changed_by": "system"
+      },
+      {
+        "from_status": "CREATED",
+        "to_status": "PAID",
+        "changed_at": { "$date": "2024-06-01T10:15:00Z" },
+        "changed_by": "payment-service"
+      },
+      {
+        "from_status": "PAID",
+        "to_status": "IN_PROGRESS",
+        "changed_at": { "$date": "2024-06-02T08:00:00Z" },
+        "changed_by": "ops-team"
+      },
+      {
+        "from_status": "IN_PROGRESS",
+        "to_status": "DELIVERED",
+        "changed_at": { "$date": "2024-06-05T14:00:00Z" },
+        "changed_by": "ops-team"
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "64e1000000000000000002" },
+    "customer_id": { "$oid": "64a1000000000000000002" },
+    "status": "PAID",
+    "created_at": { "$date": "2024-06-10T09:00:00Z" },
+    "updated_at": { "$date": "2024-06-10T09:30:00Z" },
+    "items": [
+      {
+        "product_id": { "$oid": "64d1000000000000000003" },
+        "product_name": "Auditoría SEO Básica",
+        "quantity": 1,
+        "unit_price": 350000
+      }
+    ],
+    "total_amount": 350000,
+    "payments": [
+      {
+        "payment_id": "PAY-002-A",
+        "method": "bank_transfer",
+        "amount": 350000,
+        "status": "APPROVED",
+        "attempted_at": { "$date": "2024-06-10T09:20:00Z" },
+        "gateway_ref": "GW-2024-002",
+        "error": null
+      }
+    ],
+    "fulfillment": {
+      "status": "PENDING",
+      "assigned_to": null,
+      "updated_at": { "$date": "2024-06-10T09:30:00Z" }
+    },
+    "status_history": [
+      {
+        "from_status": null,
+        "to_status": "CREATED",
+        "changed_at": { "$date": "2024-06-10T09:00:00Z" },
+        "changed_by": "system"
+      },
+      {
+        "from_status": "CREATED",
+        "to_status": "PAID",
+        "changed_at": { "$date": "2024-06-10T09:30:00Z" },
+        "changed_by": "payment-service"
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "64e1000000000000000003" },
+    "customer_id": { "$oid": "64a1000000000000000001" },
+    "status": "DELIVERED",
+    "created_at": { "$date": "2024-07-01T11:00:00Z" },
+    "updated_at": { "$date": "2024-07-08T16:00:00Z" },
+    "items": [
+      {
+        "product_id": { "$oid": "64d1000000000000000007" },
+        "product_name": "Mentoría Agile para Equipos",
+        "quantity": 1,
+        "unit_price": 1200000
+      }
+    ],
+    "total_amount": 1200000,
+    "payments": [
+      {
+        "payment_id": "PAY-003-A",
+        "method": "credit_card",
+        "amount": 1200000,
+        "status": "APPROVED",
+        "attempted_at": { "$date": "2024-07-01T11:10:00Z" },
+        "gateway_ref": "GW-2024-003",
+        "error": null
+      }
+    ],
+    "fulfillment": {
+      "status": "DONE",
+      "assigned_to": "agile-team",
+      "updated_at": { "$date": "2024-07-08T16:00:00Z" }
+    },
+    "status_history": [
+      {
+        "from_status": null,
+        "to_status": "CREATED",
+        "changed_at": { "$date": "2024-07-01T11:00:00Z" },
+        "changed_by": "system"
+      },
+      {
+        "from_status": "CREATED",
+        "to_status": "PAID",
+        "changed_at": { "$date": "2024-07-01T11:10:00Z" },
+        "changed_by": "payment-service"
+      },
+      {
+        "from_status": "PAID",
+        "to_status": "IN_PROGRESS",
+        "changed_at": { "$date": "2024-07-02T08:00:00Z" },
+        "changed_by": "ops-team"
+      },
+      {
+        "from_status": "IN_PROGRESS",
+        "to_status": "DELIVERED",
+        "changed_at": { "$date": "2024-07-08T16:00:00Z" },
+        "changed_by": "ops-team"
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "64e1000000000000000004" },
+    "customer_id": { "$oid": "64a1000000000000000003" },
+    "status": "CANCELED",
+    "created_at": { "$date": "2024-07-05T14:00:00Z" },
+    "updated_at": { "$date": "2024-07-06T09:00:00Z" },
+    "items": [
+      {
+        "product_id": { "$oid": "64d1000000000000000005" },
+        "product_name": "Mentoría 1:1 Desarrollo Web",
+        "quantity": 1,
+        "unit_price": 480000
+      }
+    ],
+    "total_amount": 480000,
+    "payments": [
+      {
+        "payment_id": "PAY-004-A",
+        "method": "credit_card",
+        "amount": 480000,
+        "status": "FAILED",
+        "attempted_at": { "$date": "2024-07-05T14:05:00Z" },
+        "gateway_ref": null,
+        "error": "card_declined"
+      },
+      {
+        "payment_id": "PAY-004-B",
+        "method": "credit_card",
+        "amount": 480000,
+        "status": "FAILED",
+        "attempted_at": { "$date": "2024-07-05T14:20:00Z" },
+        "gateway_ref": null,
+        "error": "card_declined"
+      }
+    ],
+    "fulfillment": {
+      "status": "PENDING",
+      "assigned_to": null,
+      "updated_at": { "$date": "2024-07-05T14:00:00Z" }
+    },
+    "status_history": [
+      {
+        "from_status": null,
+        "to_status": "CREATED",
+        "changed_at": { "$date": "2024-07-05T14:00:00Z" },
+        "changed_by": "system"
+      },
+      {
+        "from_status": "CREATED",
+        "to_status": "CANCELED",
+        "changed_at": { "$date": "2024-07-06T09:00:00Z" },
+        "changed_by": "customer"
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "64e1000000000000000005" },
+    "customer_id": { "$oid": "64a1000000000000000002" },
+    "status": "IN_PROGRESS",
+    "created_at": { "$date": "2024-07-15T10:00:00Z" },
+    "updated_at": { "$date": "2024-07-16T08:00:00Z" },
+    "items": [
+      {
+        "product_id": { "$oid": "64d1000000000000000004" },
+        "product_name": "Auditoría de Seguridad Web",
+        "quantity": 1,
+        "unit_price": 600000
+      },
+      {
+        "product_id": { "$oid": "64d1000000000000000006" },
+        "product_name": "Plan Soporte Técnico Mensual",
+        "quantity": 1,
+        "unit_price": 550000
+      }
+    ],
+    "total_amount": 1150000,
+    "payments": [
+      {
+        "payment_id": "PAY-005-A",
+        "method": "pse",
+        "amount": 1150000,
+        "status": "APPROVED",
+        "attempted_at": { "$date": "2024-07-15T10:15:00Z" },
+        "gateway_ref": "GW-2024-005",
+        "error": null
+      }
+    ],
+    "fulfillment": {
+      "status": "ASSIGNED",
+      "assigned_to": "tech-team",
+      "updated_at": { "$date": "2024-07-16T08:00:00Z" }
+    },
+    "status_history": [
+      {
+        "from_status": null,
+        "to_status": "CREATED",
+        "changed_at": { "$date": "2024-07-15T10:00:00Z" },
+        "changed_by": "system"
+      },
+      {
+        "from_status": "CREATED",
+        "to_status": "PAID",
+        "changed_at": { "$date": "2024-07-15T10:15:00Z" },
+        "changed_by": "payment-service"
+      },
+      {
+        "from_status": "PAID",
+        "to_status": "IN_PROGRESS",
+        "changed_at": { "$date": "2024-07-16T08:00:00Z" },
+        "changed_by": "ops-team"
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "64e1000000000000000006" },
+    "customer_id": { "$oid": "64a1000000000000000004" },
+    "status": "PAID",
+    "created_at": { "$date": "2024-08-01T09:00:00Z" },
+    "updated_at": { "$date": "2024-08-01T09:20:00Z" },
+    "items": [
+      {
+        "product_id": { "$oid": "64d1000000000000000008" },
+        "product_name": "Curso Scrum Master Certificado",
+        "quantity": 1,
+        "unit_price": 890000
+      }
+    ],
+    "total_amount": 890000,
+    "payments": [
+      {
+        "payment_id": "PAY-006-A",
+        "method": "credit_card",
+        "amount": 890000,
+        "status": "FAILED",
+        "attempted_at": { "$date": "2024-08-01T09:05:00Z" },
+        "gateway_ref": null,
+        "error": "timeout"
+      },
+      {
+        "payment_id": "PAY-006-B",
+        "method": "credit_card",
+        "amount": 890000,
+        "status": "APPROVED",
+        "attempted_at": { "$date": "2024-08-01T09:18:00Z" },
+        "gateway_ref": "GW-2024-006",
+        "error": null
+      }
+    ],
+    "fulfillment": {
+      "status": "PENDING",
+      "assigned_to": null,
+      "updated_at": { "$date": "2024-08-01T09:20:00Z" }
+    },
+    "status_history": [
+      {
+        "from_status": null,
+        "to_status": "CREATED",
+        "changed_at": { "$date": "2024-08-01T09:00:00Z" },
+        "changed_by": "system"
+      },
+      {
+        "from_status": "CREATED",
+        "to_status": "PAID",
+        "changed_at": { "$date": "2024-08-01T09:20:00Z" },
+        "changed_by": "payment-service"
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "64e1000000000000000007" },
+    "customer_id": { "$oid": "64a1000000000000000003" },
+    "status": "REFUNDED",
+    "created_at": { "$date": "2024-08-10T11:00:00Z" },
+    "updated_at": { "$date": "2024-08-15T10:00:00Z" },
+    "items": [
+      {
+        "product_id": { "$oid": "64d1000000000000000009" },
+        "product_name": "Pack Plantillas Dashboard Notion",
+        "quantity": 3,
+        "unit_price": 45000
+      }
+    ],
+    "total_amount": 135000,
+    "payments": [
+      {
+        "payment_id": "PAY-007-A",
+        "method": "pse",
+        "amount": 135000,
+        "status": "APPROVED",
+        "attempted_at": { "$date": "2024-08-10T11:10:00Z" },
+        "gateway_ref": "GW-2024-007",
+        "error": null
+      },
+      {
+        "payment_id": "PAY-007-B",
+        "method": "refund",
+        "amount": 135000,
+        "status": "APPROVED",
+        "attempted_at": { "$date": "2024-08-15T10:00:00Z" },
+        "gateway_ref": "REF-2024-007",
+        "error": null
+      }
+    ],
+    "fulfillment": {
+      "status": "FAILED",
+      "assigned_to": "ops-team",
+      "updated_at": { "$date": "2024-08-12T09:00:00Z" }
+    },
+    "status_history": [
+      {
+        "from_status": null,
+        "to_status": "CREATED",
+        "changed_at": { "$date": "2024-08-10T11:00:00Z" },
+        "changed_by": "system"
+      },
+      {
+        "from_status": "CREATED",
+        "to_status": "PAID",
+        "changed_at": { "$date": "2024-08-10T11:10:00Z" },
+        "changed_by": "payment-service"
+      },
+      {
+        "from_status": "PAID",
+        "to_status": "IN_PROGRESS",
+        "changed_at": { "$date": "2024-08-11T08:00:00Z" },
+        "changed_by": "ops-team"
+      },
+      {
+        "from_status": "IN_PROGRESS",
+        "to_status": "REFUNDED",
+        "changed_at": { "$date": "2024-08-15T10:00:00Z" },
+        "changed_by": "ops-team"
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "64e1000000000000000008" },
+    "customer_id": { "$oid": "64a1000000000000000004" },
+    "status": "CREATED",
+    "created_at": { "$date": "2024-09-01T08:00:00Z" },
+    "updated_at": { "$date": "2024-09-01T08:00:00Z" },
+    "items": [
+      {
+        "product_id": { "$oid": "64d1000000000000000001" },
+        "product_name": "Pack Plantillas Figma Pro",
+        "quantity": 1,
+        "unit_price": 79000
+      },
+      {
+        "product_id": { "$oid": "64d1000000000000000008" },
+        "product_name": "Curso Scrum Master Certificado",
+        "quantity": 1,
+        "unit_price": 890000
+      }
+    ],
+    "total_amount": 969000,
+    "payments": [],
+    "fulfillment": {
+      "status": "PENDING",
+      "assigned_to": null,
+      "updated_at": { "$date": "2024-09-01T08:00:00Z" }
+    },
+    "status_history": [
+      {
+        "from_status": null,
+        "to_status": "CREATED",
+        "changed_at": { "$date": "2024-09-01T08:00:00Z" },
+        "changed_by": "system"
+      }
+    ]
+  }
+]

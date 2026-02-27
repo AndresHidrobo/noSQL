@@ -1,0 +1,32 @@
+[
+  {
+    "_id": { "$oid": "64c1000000000000000001" },
+    "name": "Plantillas",
+    "slug": "plantillas",
+    "description": "Plantillas digitales para diseño, presentaciones y documentos"
+  },
+  {
+    "_id": { "$oid": "64c1000000000000000002" },
+    "name": "Auditorías",
+    "slug": "auditorias",
+    "description": "Servicios de auditoría técnica y de procesos"
+  },
+  {
+    "_id": { "$oid": "64c1000000000000000003" },
+    "name": "Mentorías",
+    "slug": "mentorias",
+    "description": "Sesiones de mentoría personalizada con expertos"
+  },
+  {
+    "_id": { "$oid": "64c1000000000000000004" },
+    "name": "Soporte Técnico",
+    "slug": "soporte-tecnico",
+    "description": "Planes y paquetes de soporte técnico"
+  },
+  {
+    "_id": { "$oid": "64c1000000000000000005" },
+    "name": "Cursos",
+    "slug": "cursos",
+    "description": "Cursos digitales y programas de formación"
+  }
+]

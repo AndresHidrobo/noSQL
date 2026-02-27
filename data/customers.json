@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Ana García",
+    "email": "ana.garcia@email.com",
+    "phone": "+57 300 111 2222",
+    "address": {
+      "city": "Medellín",
+      "country": "Colombia"
+    },
+    "created_at": { "$date": "2024-01-10T08:00:00Z" },
+    "is_active": true
+  },
+  {
+    "name": "Carlos Mendoza",
+    "email": "carlos.mendoza@email.com",
+    "phone": "+57 310 222 3333",
+    "address": {
+      "city": "Bogotá",
+      "country": "Colombia"
+    },
+    "created_at": { "$date": "2024-02-15T09:00:00Z" },
+    "is_active": true
+  },
+  {
+    "name": "Laura Torres",
+    "email": "laura.torres@email.com",
+    "phone": "+57 320 333 4444",
+    "address": {
+      "city": "Cali",
+      "country": "Colombia"
+    },
+    "created_at": { "$date": "2024-03-01T10:00:00Z" },
+    "is_active": true
+  },
+  {
+    "name": "Pedro Ramírez",
+    "email": "pedro.ramirez@email.com",
+    "phone": "+57 311 444 5555",
+    "address": {
+      "city": "Barranquilla",
+      "country": "Colombia"
+    },
+    "created_at": { "$date": "2024-04-20T11:00:00Z" },
+    "is_active": true
+  },
+  {
+    "name": "Sofía Herrera",
+    "email": "sofia.herrera@email.com",
+    "phone": "+57 312 555 6666",
+    "address": {
+      "city": "Cartagena",
+      "country": "Colombia"
+    },
+    "created_at": { "$date": "2024-05-05T12:00:00Z" },
+    "is_active": false
+  }
+]

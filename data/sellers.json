@@ -1,0 +1,29 @@
+[
+  {
+    "_id": { "$oid": "64b1000000000000000001" },
+    "name": "DesignPro Studio",
+    "email": "hello@designpro.co",
+    "description": "Plantillas y recursos de diseño premium",
+    "rating": 4.8,
+    "created_at": { "$date": "2023-06-01T08:00:00Z" },
+    "is_active": true
+  },
+  {
+    "_id": { "$oid": "64b1000000000000000002" },
+    "name": "TechConsult SAS",
+    "email": "soporte@techconsult.co",
+    "description": "Auditorías, mentorías y soporte técnico especializado",
+    "rating": 4.5,
+    "created_at": { "$date": "2023-07-15T09:00:00Z" },
+    "is_active": true
+  },
+  {
+    "_id": { "$oid": "64b1000000000000000003" },
+    "name": "AgileCoach Labs",
+    "email": "info@agilecoach.io",
+    "description": "Cursos, mentorías y consultoría ágil",
+    "rating": 4.9,
+    "created_at": { "$date": "2023-09-01T10:00:00Z" },
+    "is_active": true
+  }
+]
